@@ -1,0 +1,16 @@
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\bin\Debug\net10.0\oopSession01.exe
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\bin\Debug\net10.0\oopSession01.deps.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\bin\Debug\net10.0\oopSession01.runtimeconfig.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\bin\Debug\net10.0\oopSession01.runtimeconfig.dev.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\bin\Debug\net10.0\oopSession01.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\bin\Debug\net10.0\oopSession01.pdb
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.AssemblyInfoInputs.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.AssemblyInfo.cs
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.csproj.CoreCompileInputs.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\refint\oopSession01.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.pdb
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSession01.genruntimeconfig.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\ref\oopSession01.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\c# basics\oopSession01\oopSession01\obj\Debug\net10.0\oopSessi.BAC87C05.Up2Date
